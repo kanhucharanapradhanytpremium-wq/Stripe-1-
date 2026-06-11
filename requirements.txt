@@ -1,0 +1,5 @@
+Flask==2.3.3
+requests==2.31.0
+Faker==19.13.0
+user-agent==0.1.10
+gunicorn==21.2.0
